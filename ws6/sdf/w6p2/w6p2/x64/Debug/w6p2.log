@@ -1,0 +1,37 @@
+﻿  College.cpp
+  Employee.cpp
+  Professor.cpp
+E:\School\OOP345 workshop\ws6\sdf\w6p2\w6p2\Professor.h(14,14): error C3668: 'seneca::Professor::display': method with override specifier 'override' did not override any base class methods
+E:\School\OOP345 workshop\ws6\sdf\w6p2\w6p2\Professor.h(17,21): error C3668: 'seneca::Professor::status': method with override specifier 'override' did not override any base class methods
+  Student.cpp
+  Utilities.cpp
+E:\School\OOP345 workshop\ws6\sdf\w6p2\w6p2\Professor.h(14,14): error C3668: 'seneca::Professor::display': method with override specifier 'override' did not override any base class methods
+E:\School\OOP345 workshop\ws6\sdf\w6p2\w6p2\Professor.h(17,21): error C3668: 'seneca::Professor::status': method with override specifier 'override' did not override any base class methods
+E:\School\OOP345 workshop\ws6\sdf\w6p2\w6p2\Utilities.cpp(26,30): error C2440: 'return': cannot convert from 'seneca::Employee *' to 'seneca::Person *'
+E:\School\OOP345 workshop\ws6\sdf\w6p2\w6p2\Utilities.cpp(26,24): message : Types pointed to are unrelated; conversion requires reinterpret_cast, C-style cast or parenthesized function-style cast
+E:\School\OOP345 workshop\ws6\sdf\w6p2\w6p2\Utilities.cpp(30,29): error C2440: 'return': cannot convert from 'seneca::Student *' to 'seneca::Person *'
+E:\School\OOP345 workshop\ws6\sdf\w6p2\w6p2\Utilities.cpp(30,23): message : Types pointed to are unrelated; conversion requires reinterpret_cast, C-style cast or parenthesized function-style cast
+E:\School\OOP345 workshop\ws6\sdf\w6p2\w6p2\Utilities.cpp(34,31): error C2440: 'return': cannot convert from 'seneca::Professor *' to 'seneca::Person *'
+E:\School\OOP345 workshop\ws6\sdf\w6p2\w6p2\Utilities.cpp(34,25): message : Types pointed to are unrelated; conversion requires reinterpret_cast, C-style cast or parenthesized function-style cast
+  w6_p2.cpp
+E:\School\OOP345 workshop\ws6\sdf\w6p2\w6p2\w6_p2.cpp(53,7): error C2039: 'list': is not a member of 'std'
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.33.31629\include\vector(24): message : see declaration of 'std'
+E:\School\OOP345 workshop\ws6\sdf\w6p2\w6p2\w6_p2.cpp(53,11): error C2065: 'list': undeclared identifier
+E:\School\OOP345 workshop\ws6\sdf\w6p2\w6p2\w6_p2.cpp(53,12): error C2059: syntax error: 'const'
+E:\School\OOP345 workshop\ws6\sdf\w6p2\w6p2\w6_p2.cpp(61,14): error C2039: 'select': is not a member of 'seneca::College'
+E:\School\OOP345 workshop\ws6\sdf\w6p2\w6p2\College.h(9): message : see declaration of 'seneca::College'
+E:\School\OOP345 workshop\ws6\sdf\w6p2\w6p2\w6_p2.cpp(61,31): error C2065: 'persons': undeclared identifier
+E:\School\OOP345 workshop\ws6\sdf\w6p2\w6p2\w6_p2.cpp(65,18): error C2065: 'persons': undeclared identifier
+E:\School\OOP345 workshop\ws6\sdf\w6p2\w6p2\w6_p2.cpp(65,38): error C3536: 'it': cannot be used before it is initialized
+E:\School\OOP345 workshop\ws6\sdf\w6p2\w6p2\w6_p2.cpp(65,41): error C2065: 'persons': undeclared identifier
+E:\School\OOP345 workshop\ws6\sdf\w6p2\w6p2\w6_p2.cpp(67,5): error C2100: illegal indirection
+E:\School\OOP345 workshop\ws6\sdf\w6p2\w6p2\w6_p2.cpp(73,2): error C2065: 'persons': undeclared identifier
+E:\School\OOP345 workshop\ws6\sdf\w6p2\w6p2\w6_p2.cpp(81,14): error C2039: 'select': is not a member of 'seneca::College'
+E:\School\OOP345 workshop\ws6\sdf\w6p2\w6p2\College.h(9): message : see declaration of 'seneca::College'
+E:\School\OOP345 workshop\ws6\sdf\w6p2\w6p2\w6_p2.cpp(81,33): error C2065: 'persons': undeclared identifier
+E:\School\OOP345 workshop\ws6\sdf\w6p2\w6p2\w6_p2.cpp(85,28): error C2065: 'persons': undeclared identifier
+E:\School\OOP345 workshop\ws6\sdf\w6p2\w6p2\w6_p2.cpp(85,3): error C2734: 'person': 'const' object must be initialized if not 'extern'
+E:\School\OOP345 workshop\ws6\sdf\w6p2\w6p2\w6_p2.cpp(85,3): error C3531: 'person': a symbol whose type contains 'auto' must have an initializer
+E:\School\OOP345 workshop\ws6\sdf\w6p2\w6p2\w6_p2.cpp(85,26): error C2143: syntax error: missing ';' before ':'
+E:\School\OOP345 workshop\ws6\sdf\w6p2\w6p2\w6_p2.cpp(85,35): error C2143: syntax error: missing ';' before ')'
+  Generating Code...
